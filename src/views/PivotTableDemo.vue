@@ -10,30 +10,27 @@ const state = {
       // Uncomment the line below to connect to your local PivotTableDev server
       // url: "ws://localhost:9501",
       // Step 4.b. Specify the name of your data source
-      name: "StateNames",
+      name: "ProductSales",
     },
   },
   slice: {
     rows: [
       {
-        fieldName: "Year",
+        fieldName: "Category",
       },
       {
-        fieldName: "Gender",
-      },
-      {
-        fieldName: "Name",
+        fieldName: "Color",
       },
     ],
     values: [
       {
-        fieldName: "Count",
+        fieldName: "Price",
         aggregation: "sum",
       },
     ],
     columns: [
       {
-        fieldName: "State",
+        fieldName: "Country",
       },
     ],
   },
@@ -45,7 +42,7 @@ const state = {
     <h1 className="page-title">PivotTableDev</h1>
     <p>
       The pivot table below is connected to our demo server and
-      displays the 150MB dataset with 5.6M records of US kids' naming trends&nbsp;(1910-2014).
+      displays the ProductSales dataset with 999 records of product sales across 6&nbsp;countries.
     </p>
     <p>Check out how to add PivotTableDev to your project:</p>
   </div>
