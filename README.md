@@ -43,7 +43,7 @@ The project will be automatically opened in your browser.
 
 ## What is inside the project
 
-The Vue sample project contains a basic example of PivotTableDev usage: a pivot table that is connected to the PivotTableDev demo server and displays the ProductSales dataset with 999 records of product sales across 6 countries.
+The Vue sample project contains a basic example of PivotTableDev usage: a pivot table connected to the PivotTableDev demo server, which hosts a 150MB dataset with 5.6M records of US kids' naming trends (1910-2014).
 
 ## Related PivotTableDev docs
 
