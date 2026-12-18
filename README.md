@@ -57,7 +57,7 @@ To share your feedback or ask questions, fill out our [Contact form](https://www
 
 ## PivotTableDev licensing
 
-This sample project is released under the MIT license (free and open-source). Also, it uses the [PivotTableDev wrapper for Vue](https://github.com/PivotTableDev/vue), which is distributed under the terms and conditions of the PivotTableDev Software License Agreement: https://www.pivottable.dev/software-license-agreement ("Agreement").
+This sample project is released under the MIT license (free and open-source). Also, it uses the [PivotTableDev wrapper for Vue](https://github.com/PivotTableDev/vue), which is governed by the PivotTableDev Software License Agreement: https://www.pivottable.dev/software-license-agreement ("Agreement").
 
 A free, time-limited trial is available to help you evaluate the product. For pricing information on the commercial license models, [contact us](https://www.pivottable.dev/contact).
 
